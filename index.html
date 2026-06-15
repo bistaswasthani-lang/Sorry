@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sincere Apology</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <div class="status-icon">✉️</div>
+        <h1>सच्चा माफीनामा</h1>
+        <p class="message">
+            "भर्खरै घटेको घटना वा असमझदारी प्रति म गहिरो दुःख व्यक्त गर्दछु। मेरो तर्फबाट भएको गल्ती वा कमजोरी स्वीकार गर्दै म क्षमाप्रार्थी छु। भविष्यमा यस्ता त्रुटिहरू नदोहोर्याउने प्रतिबद्धता व्यक्त गर्दछु र हाम्रो आपसी समझदारी यथावत रहने आशा राख्दछु।"
+        </p>
+        <div class="divider"></div>
+        <p class="footer-text">कृपया मेरो यो आग्रहलाई स्वीकार गरिदिनुहोला।</p>
+        <div class="btn-group">
+            <button class="btn btn-yes" onclick="accepted()">माफी स्वीकार गर्नुहोस्</button>
+            <button class="btn btn-no" id="noBtn" onmouseover="moveButton()">अस्वीकार</button>
+        </div>
+    </div>
+
+    <script>
+        function accepted() {
+            alert("तपाईंको उदारताको लागि धन्यवाद। म यसको कदर गर्दछु।");
+        }
+
+        function moveButton() {
+            const btn = document.getElementById('noBtn');
+            const x = Math.random() * (window.innerWidth - btn.clientWidth);
+            const y = Math.random() * (window.innerHeight - btn.clientHeight);
+            btn.style.position = 'absolute';
+            btn.style.left = x + 'px';
+            btn.style.top = y + 'px';
+        }
+    </script>
+</body>
+</html>
